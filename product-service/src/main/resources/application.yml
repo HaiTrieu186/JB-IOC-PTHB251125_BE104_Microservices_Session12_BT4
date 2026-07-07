@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: product-service
+  data:
+    redis:
+      port: 6379
+      host: localhost # phải thay bằng tên service
+server:
+  port: 8081
